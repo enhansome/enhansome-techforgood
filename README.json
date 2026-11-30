@@ -19,7 +19,7 @@
             "open_issues": 109,
             "owner": "a11yproject",
             "repo": "a11yproject.com",
-            "stars": 3913,
+            "stars": 3914,
             "topics": [
               "a11y",
               "accessibility",
@@ -88,7 +88,7 @@
             "id": 93387617,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-13T15:22:07Z",
+            "last_commit": "2026-11-30T17:52:27Z",
             "open_issues": 45,
             "owner": "kanedata",
             "repo": "find-that-charity",
@@ -247,7 +247,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:08:52.003Z",
+    "last_updated": "2026-11-30T21:39:11.526Z",
     "original_repository_info": {
       "archived": false,
       "description": "A selection of projects, organisations and useful tools for social-impact tech",
